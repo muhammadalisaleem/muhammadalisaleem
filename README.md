@@ -10,8 +10,9 @@
 ---
 
 🌐 **Socials:**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-link)  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wanderlens)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-profile-link/)  
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ali.capts/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@muhammad-ali-saleem)
 
 ---
 
@@ -75,11 +76,6 @@
 
 ![Ali's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammadalisaleem&show_icons=true&theme=tokyonight)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadalisaleem&layout=compact&theme=tokyonight)
-
----
-
-🔝 **Top Contributed Repo**
-![Repo Card](https://github-contributor-stats.vercel.app/api?username=muhammadalisaleem&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
 ---
 
