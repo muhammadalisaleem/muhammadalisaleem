@@ -1,6 +1,7 @@
-# 👋 Hey there! I'm Muhammad Ali Saleem
+Muhammad Ali Saleem
 
 👨‍💻 **About Me:**
+
 🎓 Data Science student at FAST-NUCES  
 💡 Passionate about AI, analytics, and building meaningful data-driven solutions  
 📊 Experienced in Machine Learning, Business Intelligence, and Data Visualization  
@@ -11,7 +12,9 @@
 
 🌐 **Socials:**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-profile-link/)  
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ali.capts/)
+
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@muhammad-ali-saleem)
 
 ---
